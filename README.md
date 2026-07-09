@@ -1,18 +1,17 @@
-# React + Vite
+Description : Built a CoinToss app by applying the concepts by applying the concepts of react js such as "Multi-State-Components" , "functional" and "class" Componets , Prarent and Child function relation , Contant element , Switch Cases ,  react states (controlled and uncontrolled) , react props , javascript onclick() event , basics of javascript , flexbox and Media query , HTML/CSS , etc .
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<img width="1536" height="777" alt="Screenshot 2026-07-10 021014" src="https://github.com/user-attachments/assets/b9ae4beb-e29c-4754-ac5f-a661ebd540c5" />
 
-Currently, two official plugins are available:
+Functionality : The app have the following functionalities -
+1. Initially, the page should have the No Active Event View
+2. When the image of an event item with registrationStatus as YET_TO_REGISTER is clicked, then the Yet To Register View should be displayed
+3. When the image of an event item with registrationStatus as REGISTERED is clicked, then the Registered View should be displayed
+4. When the image of an event item with registrationStatus as REGISTRATIONS_CLOSED is clicked, then the Registrations Closed View should be displayed
+5. The Events component is provided with eventsList. It consists of a list of event objects with the following properties in each event object
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+{ Key	: Data Type } = { id: String , imageUrl :	String , name	: String , location	: String , registrationStatus	: String } 
 
-## React Compiler
+Structure : 
+<img width="1206" height="661" alt="image" src="https://github.com/user-attachments/assets/12eec95a-6f80-441e-9953-3123776c71d9" />
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
-
-Note: This will impact Vite dev & build performances.
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Deployment : https://prasad616.ccbp.tech/
